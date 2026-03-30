@@ -1,0 +1,15 @@
+{
+  "name": "auto-refresh",
+  "version": "1.0.0",
+  "description": "Headless Puppeteer auto-refresh — runs 24/7 on Railway",
+  "main": "refresh.js",
+  "scripts": {
+    "start": "node refresh.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
